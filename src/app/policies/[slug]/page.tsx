@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const ADDRESS =
   "13 Sapna Tower, near Marudhar Mart, Kalwar Road, Govindpura, Jaipur, Rajasthan 302012";
-const PHONE = "+91 9269666646";
+const PHONE = "+91 9251666646";
 
 type Section = {
   heading?: string;
@@ -161,7 +161,7 @@ const policies: Record<string, Policy> = {
       {
         heading: "Cancellation",
         bullets: [
-          "A cancellation is accepted when you ask immediately after placing the order and before the order has been handed to the courier. Call +91 9269666646 with your order ID.",
+          "A cancellation is accepted when you ask immediately after placing the order and before the order has been handed to the courier. Call +91 9251666646 with your order ID.",
           "Once the order has been shipped, we cannot cancel it. You can refuse delivery or follow the return rules below.",
           "If a cancellation is accepted and payment was already taken, we refund the full amount in INR.",
         ],
@@ -286,7 +286,7 @@ function ContactPage() {
             Call the helpline
           </dt>
           <dd className="mt-1">
-            <a href="tel:+919269666646" className="text-sm text-[var(--navy)]">
+            <a href="tel:+919251666646" className="text-sm text-[var(--navy)]">
               {PHONE}
             </a>
           </dd>
@@ -295,7 +295,7 @@ function ContactPage() {
           <dt className="text-sm font-semibold text-[var(--ink)]">WhatsApp</dt>
           <dd className="mt-1">
             <a
-              href="https://wa.me/919269666646"
+              href="https://wa.me/919251666646"
               className="text-sm text-[var(--navy)]"
             >
               {PHONE}
@@ -306,10 +306,10 @@ function ContactPage() {
           <dt className="text-sm font-semibold text-[var(--ink)]">Email us</dt>
           <dd className="mt-1">
             <a
-              href="mailto:connect@chairbord.com"
+              href="mailto:ceo@chairbord.com"
               className="text-sm text-[var(--navy)]"
             >
-              connect@chairbord.com
+              ceo@chairbord.com
             </a>
           </dd>
         </div>

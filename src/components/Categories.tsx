@@ -3,11 +3,11 @@ import { categories } from "@/data/products";
 
 export default function Categories() {
   return (
-    <section className="site-width py-8 md:py-10">
+    <section id="shop-categories" className="site-width py-8 md:py-10">
       <h2 className="mb-4 text-xl font-semibold tracking-tight text-[var(--ink)] md:text-2xl">
         Shop by category
       </h2>
-      <div className="grid grid-cols-2 items-stretch gap-3 sm:grid-cols-3 sm:gap-4">
+      <div className="grid grid-cols-1 items-stretch gap-3 sm:grid-cols-3 sm:gap-4">
         {categories.map((c) => (
           <Link
             key={c.id}

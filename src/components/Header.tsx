@@ -134,7 +134,7 @@ export default function Header() {
         >
           <ul className="site-width flex items-center gap-6 py-2.5 text-sm font-medium text-[var(--ink)] lg:gap-8">
             <li>
-              <Link href="/#cleaning-kit" className="hover:text-[var(--navy)]">
+              <Link href="/#shop-categories" className="hover:text-[var(--navy)]">
                 Shop by Category
               </Link>
             </li>
@@ -211,7 +211,7 @@ export default function Header() {
               />
             </form>
             <div className="flex flex-col gap-1 text-sm font-medium">
-              <Link href="/#cleaning-kit" className="rounded-lg px-3 py-2.5 hover:bg-black/5">
+              <Link href="/#shop-categories" className="rounded-lg px-3 py-2.5 hover:bg-black/5">
                 Shop by Category
               </Link>
               {categories.map((c) => (
@@ -235,12 +235,6 @@ export default function Header() {
             </div>
           </div>
         )}
-      </div>
-
-      <div className="bg-[var(--sand)] py-2 text-center text-[13px] font-medium leading-5 text-[var(--ink)]">
-        Get 10% off on first order use{" "}
-        <span className="font-semibold">&quot;CBTRACK10&quot;</span> code at
-        checkout
       </div>
     </header>
   );

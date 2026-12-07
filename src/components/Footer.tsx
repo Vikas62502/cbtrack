@@ -14,16 +14,16 @@ export default function Footer() {
             accessories. Prices in INR.
           </p>
           <a
-            href="mailto:connect@chairbord.com"
+            href="mailto:ceo@chairbord.com"
             className="mt-4 block text-sm text-white/90 hover:text-white"
           >
-            connect@chairbord.com
+            ceo@chairbord.com
           </a>
           <a
-            href="tel:+919269666646"
+            href="tel:+919251666646"
             className="mt-1 inline-block text-sm text-white/90 hover:text-white"
           >
-            +91 9269666646
+            +91 9251666646
           </a>
         </div>
 

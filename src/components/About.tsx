@@ -13,13 +13,19 @@ export default function About() {
       </div>
       <div>
         <h2 className="text-xl font-semibold tracking-tight text-[var(--ink)] md:text-2xl">
-          About US
+          About Us
         </h2>
         <p className="mt-4 text-[15px] leading-relaxed text-[var(--muted)]">
-          Chairbord Pvt Ltd is the company behind chairbord.in and this store.
-          We sell FASTag, GPS devices, and vehicle accessories, including car
-          key covers, tag holders, cleaning kits, cloths, brushes, and dusters.
-          Prices are in INR, and orders are delivered across India.
+          CB TRACK is a customer-focused automotive accessories brand operated
+          by Chairbord Private Limited, dedicated to making every driving
+          experience more convenient, comfortable, and stylish.
+        </p>
+        <p className="mt-4 text-[15px] leading-relaxed text-[var(--muted)]">
+          We believe that the right accessories can make a big difference in
+          your everyday driving experience. That&apos;s why we offer a wide
+          range of quality products, including premium car key covers, FASTag
+          holders, GPS devices, car cleaning kits, microfiber cloths, dusters,
+          brushes, sponges, and other essential vehicle accessories.
         </p>
         <Link
           href="/products"

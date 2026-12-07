@@ -39,9 +39,20 @@ export type Testimonial = {
   quote: string;
 };
 
-export const categories: Category[] = catalog.categories.filter(
-  (category) => category.slug !== "money-box" && category.slug !== "water-bag",
-);
+const CLEANING_CATEGORY = "car-cleaning-accessories";
+const CATEGORY_ALIASES: Record<string, string> = {
+  "cleaning-kit": CLEANING_CATEGORY,
+  duster: CLEANING_CATEGORY,
+  brushes: CLEANING_CATEGORY,
+  cloth: CLEANING_CATEGORY,
+  sponge: CLEANING_CATEGORY,
+};
+
+export const categories: Category[] = catalog.categories;
+
+export function resolveCategorySlug(slug: string) {
+  return CATEGORY_ALIASES[slug] || slug;
+}
 export const collections: Collection[] = catalog.collections.filter(
   (collection) => collection.slug !== "home-essentials",
 );
@@ -69,7 +80,8 @@ export function getProductBySlug(slug: string) {
 }
 
 export function getProductsByCategory(slug: string) {
-  return products.filter((p) => p.category === slug);
+  const resolved = resolveCategorySlug(slug);
+  return products.filter((p) => p.category === resolved);
 }
 
 export function searchProducts(query: string) {
@@ -83,14 +95,19 @@ export function searchProducts(query: string) {
   );
 }
 
-/** Banner products from JSON — each product appears once. */
-export function getBannerProducts() {
-  const seen = new Set<string>();
-  return products.filter((p) => {
-    if (!p.banner) return false;
-    if (seen.has(p.id)) return false;
-    seen.add(p.id);
-    return true;
+/** Homepage banner slides — one per shop category. */
+export function getCategoryBannerSlides() {
+  return categories.map((category) => {
+    const items = getProductsByCategory(category.slug);
+    const fromPrice = items.reduce(
+      (lowest, item) => Math.min(lowest, item.price),
+      Number.POSITIVE_INFINITY,
+    );
+    return {
+      category,
+      fromPrice: Number.isFinite(fromPrice) ? fromPrice : 0,
+      count: items.length,
+    };
   });
 }
 
