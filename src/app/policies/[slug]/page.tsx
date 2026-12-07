@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 const ADDRESS =
-  "13 Sapna Tower, near Marudhar Mart, Kalwar Road, Govindpura, Jaipur, Rajasthan 302012";
+  "Police Station, Plot. No. 10, In Scheme Shri Shyam Vihar, Old, Gokulpura - Kalwar Rd, kardhani, Jaipur, Rajasthan 302012";
 const PHONE = "+91 9251666646";
 
 type Section = {
