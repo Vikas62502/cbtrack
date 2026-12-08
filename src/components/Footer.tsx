@@ -9,9 +9,8 @@ export default function Footer() {
         <div>
           <BrandLogo inverted />
           <p className="mt-3 max-w-sm text-sm leading-relaxed text-white/70">
-            Chairbord Pvt Ltd, Police Station, Plot. No. 10, In Scheme Shri
-            Shyam Vihar, Old, Gokulpura - Kalwar Rd, kardhani, Jaipur,
-            Rajasthan 302012.
+            Plot. No. 10, In Scheme Shri Shyam Vihar, Old, Gokulpura - Kalwar
+            Rd, kardhani, Jaipur, Rajasthan 302012.
           </p>
           <a
             href="mailto:ceo@chairbord.com"

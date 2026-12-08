@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 const ADDRESS =
-  "Police Station, Plot. No. 10, In Scheme Shri Shyam Vihar, Old, Gokulpura - Kalwar Rd, kardhani, Jaipur, Rajasthan 302012";
+  "Plot. No. 10, In Scheme Shri Shyam Vihar, Old, Gokulpura - Kalwar Rd, kardhani, Jaipur, Rajasthan 302012";
 const PHONE = "+91 9251666646";
 
 type Section = {
@@ -316,7 +316,7 @@ function ContactPage() {
         <div>
           <dt className="text-sm font-semibold text-[var(--ink)]">Location</dt>
           <dd className="mt-1 text-sm leading-relaxed text-[var(--ink)]/85">
-            Chairbord Pvt Ltd, {ADDRESS}
+            {ADDRESS}
           </dd>
         </div>
         <div>
